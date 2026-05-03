@@ -1,0 +1,14 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "M1qjLaZk_NsYvMlEVgJUj"
+uri = "file://artifacts/school-website/public/hero-bg.png"
+type = "image"
+title = "school building exterior"
+
+[[generated]]
+id = "NFVGgTMgLA8WOJRZQErjh"
+uri = "file://artifacts/school-website/public/director.png"
+type = "image"
+title = "professional portrait of school director"
