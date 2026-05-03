@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import directorPhoto from "@assets/image_1777787898081.png";
 
 export function Administration() {
   return (
@@ -22,7 +23,7 @@ export function Administration() {
           >
             <div className="w-full md:w-2/5 aspect-[4/5] md:aspect-auto">
               <img 
-                src={`${import.meta.env.BASE_URL}director.png`} 
+                src={directorPhoto} 
                 alt="Ergash Karimov, School Director" 
                 className="w-full h-full object-cover object-center"
               />
