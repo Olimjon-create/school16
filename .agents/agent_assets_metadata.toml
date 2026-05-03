@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "M1qjLaZk_NsYvMlEVgJUj"
@@ -12,3 +11,9 @@ id = "NFVGgTMgLA8WOJRZQErjh"
 uri = "file://artifacts/school-website/public/director.png"
 type = "image"
 title = "professional portrait of school director"
+
+[[outputs]]
+id = "QcqlxNke2pj3o4zbHBydn"
+uri = "file://attached_assets/image_1777787898081.png"
+type = "image"
+title = "Direktor Ergash Karimov rasmi"
